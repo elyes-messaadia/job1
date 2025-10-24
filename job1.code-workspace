@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "job1",
+			"path": "../job1/job1"
+		},
+		{
+			"name": "jour2",
+			"path": "../jour2"
+		},
+		{
+			"name": "jour3",
+			"path": "../jour3"
+		},
+		{
+			"name": "jour4",
+			"path": "../jour4"
+		},
+		{
+			"name": "jour5",
+			"path": "../jour5"
+		},
+		{
+			"name": "jour6",
+			"path": "../jour6"
+		}
+	],
+	"settings": {}
+}
